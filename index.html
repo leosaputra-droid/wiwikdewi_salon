@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WiWikDewi Salon</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar Sticky */
+    .navbar {
+      background: linear-gradient(90deg, #ff4da6, #ff80bf);
+    }
+
+    /* Carousel Hero */
+    .carousel-item img {
+      height: 90vh;
+      object-fit: cover;
+      filter: brightness(60%);
+    }
+
+    .carousel-caption {
+      bottom: 30%;
+    }
+
+    .section-title {
+      color: #ff4da6;
+      font-weight: bold;
+    }
+
+    /* Gambar layanan sejajar */
+    .img-equal {
+      height: 250px;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    /* Galeri sejajar */
+    .gallery-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: transform 0.3s ease;
+    }
+    .gallery-img:hover {
+      transform: scale(1.05);
+    }
+
+    .footer {
+      background: #ff4da6;
+    }
+
+    @media (max-width: 768px) {
+      .carousel-item img {
+        height: 70vh;
+      }
+    }
+
+    /* FAQ warna pink */
+.accordion-button {
+  background-color: #ff4da6;
+  color: white;
+  font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #ff4da6;
+  color: white;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: #ff4da6;
+}
+
+/* Tombol kirim pesan warna pink */
+#kontak .btn-danger {
+  background-color: #ff4da6;
+  border-color: #ff4da6;
+}
+
+#kontak .btn-danger:hover {
+  background-color: #e60073;
+  border-color: #e60073;
+}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR STICKY -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">WiWikDewi Salon</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto text-center">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CAROUSEL HERO DENGAN TOMBOL KIRI KANAN -->
+<div id="carouselSalon" class="carousel slide" data-bs-ride="carousel" style="margin-top:70px;">
+  
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" class="d-block w-100" alt="Salon">
+      <div class="carousel-caption">
+        <h1 class="fw-bold">WiWikDewi Salon</h1>
+        <p>Salon Potong Rambut Modern & Terjangkau</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e" class="d-block w-100" alt="Potong Rambut">
+      <div class="carousel-caption">
+        <h1 class="fw-bold">Potong Rambut Stylish</h1>
+        <p>Model rambut kekinian & rapi</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f" class="d-block w-100" alt="Perawatan Rambut">
+      <div class="carousel-caption">
+        <h1 class="fw-bold">Perawatan Rambut</h1>
+        <p>Rambut sehat dan berkilau</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tombol kiri -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselSalon" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <!-- Tombol kanan -->
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselSalon" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+<!-- ABOUT US -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center section-title mb-4">Tentang Kami</h2>
+    
+    <div class="row align-items-center">
+      
+      <div class="col-md-6">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" 
+             class="img-fluid rounded shadow" alt="Salon">
+      </div>
+
+      <div class="col-md-6">
+        <h4 class="fw-bold">WiWikDewi Salon</h4>
+        <p>
+          WiWikDewi Salon adalah salon modern yang menyediakan berbagai layanan
+          perawatan rambut dengan harga terjangkau. Kami mengutamakan kualitas
+          pelayanan dan kenyamanan pelanggan.
+        </p>
+        <p>
+          Dengan tenaga profesional dan peralatan modern, kami siap membantu
+          kamu tampil lebih percaya diri setiap hari.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LAYANAN -->
+<section id="layanan" class="py-5">
+  <div class="container">
+    <h2 class="text-center section-title mb-5">Layanan Kami</h2>
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 shadow border-0">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e" class="img-equal" alt="">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Potong Rambut</h5>
+            <p>Model rambut pria & wanita sesuai tren terbaru.</p>
+            <span class="badge bg-danger">Mulai Rp15.000</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 shadow border-0">
+          <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f" class="img-equal" alt="">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Creambath</h5>
+            <p>Perawatan rambut agar sehat dan berkilau.</p>
+            <span class="badge bg-danger">Mulai Rp25.000</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 shadow border-0">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e" class="img-equal" alt="">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Hair Styling</h5>
+            <p>Styling rambut untuk acara spesial & harian.</p>
+            <span class="badge bg-danger">Mulai Rp20.000</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center section-title mb-5">Galeri Salon</h2>
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3" class="gallery-img shadow">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a" class="gallery-img shadow">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250" class="gallery-img shadow">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486" class="gallery-img shadow">
+      </div>
+    </div>
+  </div>
+</section>
+<!-- TESTIMONI TANPA CAROUSEL -->
+<section id="testimoni" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Testimoni Pelanggan</h2>
+
+    <div class="row g-4">
+
+      <!-- TESTIMONI 1 -->
+      <div class="col-md-4">
+        <div class="card shadow p-3 h-100"
+             style="border-radius: 15px; background-color: #ffc0cb;">
+          
+          <div class="d-flex align-items-center mb-2">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg"
+                 width="50" height="50"
+                 style="object-fit: cover; border-radius: 8px; border: 2px solid white;"
+                 class="me-3">
+
+            <h6 class="fw-bold mb-0">Siti</h6>
+          </div>
+
+          <p class="mb-0">
+            "Pelayanan sangat ramah dan hasilnya memuaskan."
+          </p>
+        </div>
+      </div>
+
+      <!-- TESTIMONI 2 -->
+      <div class="col-md-4">
+        <div class="card shadow p-3 h-100"
+             style="border-radius: 15px; background-color: #ffc0cb;">
+          
+          <div class="d-flex align-items-center mb-2">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg"
+                 width="50" height="50"
+                 style="object-fit: cover; border-radius: 8px; border: 2px solid white;"
+                 class="me-3">
+
+            <h6 class="fw-bold mb-0">Rina</h6>
+          </div>
+
+          <p class="mb-0">
+            "Tempat nyaman dan harga terjangkau."
+          </p>
+        </div>
+      </div>
+
+      <!-- TESTIMONI 3 -->
+      <div class="col-md-4">
+        <div class="card shadow p-3 h-100"
+             style="border-radius: 15px; background-color: #ffc0cb;">
+          
+          <div class="d-flex align-items-center mb-2">
+            <img src="https://randomuser.me/api/portraits/women/12.jpg"
+                 width="50" height="50"
+                 style="object-fit: cover; border-radius: 8px; border: 2px solid white;"
+                 class="me-3">
+
+            <h6 class="fw-bold mb-0">Dewi</h6>
+          </div>
+
+          <p class="mb-0">
+            "Hasil sesuai keinginan, pasti kembali lagi."
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- FAQ -->
+<section id="faq" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center section-title mb-5">FAQ</h2>
+
+    <div class="accordion" id="faqAccordion">
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            Apakah perlu reservasi?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+            Tidak wajib, tetapi disarankan agar tidak menunggu lama.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+            Jam buka salon?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Kami buka setiap hari pukul 08.00 - 20.00.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+            Apakah menerima hair coloring?
+          </button>
+        </h2>
+        <div id="faq3" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Ya, kami menyediakan layanan coloring dengan berbagai pilihan warna.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK + MAPS -->
+<section id="kontak" class="py-5">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">Kontak Kami</h2>
+
+    <div class="row g-4">
+
+      <!-- FORM -->
+      <div class="col-md-6">
+        <div class="card shadow border-0 p-4 h-100">
+
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Nama</label>
+              <input type="text" class="form-control" placeholder="Masukkan nama" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="Masukkan email" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Pesan</label>
+              <textarea class="form-control" rows="4" placeholder="Tulis pesan..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-danger w-100">Kirim Pesan</button>
+          </form>
+
+        </div>
+      </div>
+
+      <!-- MAPS -->
+      <div class="col-md-6">
+        <div class="card shadow border-0 h-100">
+
+          <iframe 
+            src="https://www.google.com/maps?q=Yogyakarta&output=embed"
+            width="100%" 
+            height="100%" 
+            style="border:0; min-height:400px;" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Info Kontak -->
+    <div class="text-center mt-5">
+      <p>📍 Jl. Jetis, Pendoworejo, Kec.Girimulyo, Kabupaten Kulon Progo, Daerah Istimewa Yogyakarta</p>
+      <p>📞 WhatsApp: 0822-4201-9269</p>
+      <p>🕒 Jam Buka: 08.00 - 20.00</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER BARU -->
+<footer class="footer text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">WiWikDewi Salon</h5>
+        <p>Salon modern dengan layanan terbaik dan harga terjangkau.</p>
+      </div>
+
+      <!-- Menu -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">Menu</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="#about" class="text-white text-decoration-none">About</a></li>
+          <li><a href="#layanan" class="text-white text-decoration-none">Layanan</a></li>
+          <li><a href="#galeri" class="text-white text-decoration-none">Galeri</a></li>
+          <li><a href="#kontak" class="text-white text-decoration-none">Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Kontak -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">Kontak</h5>
+        <p>📍 Jl. Jetis, Pendoworejo, Kec.Girimulyo, Kabupaten Kulon Progo, Daerah Istimewa Yogyakarta</p>
+        <p>📞 0822-4201-9269</p>
+      </div>
+
+    </div>
+
+    <hr class="bg-white">
+
+    <p class="text-center mb-0">© 2026 WiWikDewi Salon</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
